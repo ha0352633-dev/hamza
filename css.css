@@ -1,0 +1,67 @@
+*{
+  color: white;
+  font-family: sans-serif;
+}
+body{
+  background-color: rgba(52, 52, 216, 0.915);
+  display: flex;
+}
+.div1{
+  width: 50%;
+  height: 100vh;
+  background-color: rgb(52, 52, 216,0.915);
+}
+.div2{
+  width: 50%;
+  height: 100vh;
+  background-color: rgba(52, 52, 216, 0.915);;
+
+}
+.div2 a{
+  background-color: white;
+  color: black;
+  height: 10px;
+  text-decoration: none;
+ padding: 20px;
+ margin-left: 49%;
+ margin: 10PX;
+border-radius: 20px;
+ transition: .5s;
+display: flex;
+
+}
+.div2 a:hover{
+  background-color: rgba(176, 172, 172, 0.989);
+  background-color: black;
+  color: white;
+}
+.div1 a img{
+  mix-blend-mode: multiply;
+  width: 60px;
+  margin-left: 130px;
+  margin-top: 20PX;
+  transition: .5s;
+}
+.DIV3{
+  background-color: rgba(52, 52, 216, 0.915);
+  width: 75%;
+  margin-left:130PX ;
+  margin-top: 280PX;
+
+}
+.DIV3 a{
+  color: black;
+  background-color: white;
+  padding: 10PX;
+  border-radius: 15PX;
+  text-decoration: none;
+  transition: .5S;
+}
+.DIV3 A:hover{
+  color: white;
+  background-color: black;
+}
+.div2 img{
+   mix-blend-mode: multiply;
+   height: 600px;
+}
